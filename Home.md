@@ -32,7 +32,7 @@
 ## Solutions Python
 - [x] Hello World
 - [x] Variables
-- [ ] Conditionals
+- [x] Conditionals
 - [ ] Loops
 ### Data Structures
 - [ ] Arrays
