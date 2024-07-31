@@ -33,7 +33,9 @@
 - [x] Hello World
 - [x] Variables
 - [x] Conditionals
-- [ ] Loops
+- [x] Functions
+- [x] Loops
+- [x] Miscellaneous
 ### Data Structures
 - [ ] Arrays
 - [ ] Lists
@@ -60,7 +62,9 @@
 - [x] Hello World
 - [x] Variables
 - [x] Conditionals
+- [x] Functions
 - [ ] Loops
+- [x] Miscellaneous
 ### Data Structures
 - [ ] Arrays
 - [ ] Lists
